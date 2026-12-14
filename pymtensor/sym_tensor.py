@@ -1,5 +1,5 @@
 from collections import defaultdict
-from itertools import chain, combinations_with_replacement, permutations, product
+from itertools import permutations, product
 import logging
 import time
 import psutil
