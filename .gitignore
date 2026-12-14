@@ -5,11 +5,18 @@
 *.npz
 *.dat
 *.prof
-*.pyc
-*.pyo
 *.so
 *.hdf5
-build
+build/
+
+# Python build artifacts
+*.egg-info/
+dist/
+__pycache__/
+*.py[cod]
+
+# Sphinx documentation build output
+docs/_build/
 
 # Things specific to this project #
 ###################################
